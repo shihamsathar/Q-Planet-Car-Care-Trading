@@ -1,0 +1,6 @@
+{
+  "name": "QPLANET Auto Detailing & Workshop Manager",
+  "description": "Qatar-localized auto detailing & workshop management platform with official Qatar plate badges, QAR billing, omni-search & collections reports, interactive vehicle inspection, technician floor tasks, and POS invoicing.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
